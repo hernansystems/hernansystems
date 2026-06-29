@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Hernán 👋
 
-<!--
-**hernansystems/hernansystems** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design intelligent systems for hospitality, connecting people, operations and AI.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+
+- Intelligent communication platforms
+- AI-powered operational systems
+- Automation for hospitality businesses
+- Software architecture focused on long-term maintainability
+
+---
+
+## Current project
+
+🌿 **Cork Valley Platform**
+
+Building a communication platform that integrates WhatsApp, email, live chat, AI and business systems into a single architecture.
+
+---
+
+## Principles
+
+- Design systems, not only solutions.
+- Simplicity scales better than complexity.
+- Document decisions.
+- Measure before changing.
+- Keep humans in control.
+
+---
+
+> *Learning by building.*
